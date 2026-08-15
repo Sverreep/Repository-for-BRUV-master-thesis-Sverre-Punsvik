@@ -1,0 +1,6 @@
+"Test","Factor","Df","Variance","F","p_value","sig"
+"Overall model","Habitat model",7,0.042,2.825,"0.005","**"
+"Marginal effect","Substrate",3,0.006,0.957,"0.455",""
+"Marginal effect","Vegetation",2,0.009,2.152,"0.035","*"
+"Marginal effect","Depth",1,0.004,1.763,"0.165",""
+"Marginal effect","Relief",1,0.008,3.937,"0.005","**"

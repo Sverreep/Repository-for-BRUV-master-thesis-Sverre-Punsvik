@@ -1,0 +1,7 @@
+"Model","Comparison","Df","Sum of squares","R2","F","p_value","p_value_adj"
+"Absolute biomass (√ biomass; Bray–Curtis)","BRUV vs Trammel net",1,3.26449477597686,0.043343482035672,14.7521679469641,0.001,0.001
+"Absolute biomass (√ biomass; Bray–Curtis)","BRUV vs Fyke net",1,7.38319192778804,0.0790577722131547,34.5910826046571,0.001,0.001
+"Absolute biomass (√ biomass; Bray–Curtis)","Trammel net vs Fyke net",1,7.34649822842049,0.127509499710575,36.8815586989401,0.001,0.001
+"Proportional biomass (Bray–Curtis)","BRUV vs Trammel net",1,1.51486030811134,0.0193171623689891,6.49985520217213,0.001,0.001
+"Proportional biomass (Bray–Curtis)","BRUV vs Fyke net",1,6.69618066626288,0.0694418169222617,30.2314057897513,0.001,0.001
+"Proportional biomass (Bray–Curtis)","Trammel net vs Fyke net",1,5.50674820670592,0.0956158598876123,27.5241966899651,0.001,0.001

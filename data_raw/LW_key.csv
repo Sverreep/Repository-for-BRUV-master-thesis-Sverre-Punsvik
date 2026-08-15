@@ -1,0 +1,65 @@
+0,latin name,a,b,depthmax,latmin,latmax,ndata,data source
+sei,Pollachius virens,-11.32917653,2.920449349,52.5,62.0495,66.83333333,128,IMR database
+sypike,Trisopterus minutus,-11.2472266,2.868740399,336.51,57.16635962,70.60083333,575,IMR database
+blåstål,Labrus mixtus,-11.36963674,3.169416189,180,59.05,60.11666667,8,IMR's Wrasse Monitoring Project
+lange,Molva molva,-13.02261685,3.206657689,53.05,62.00703833,65.17583333,95,IMR database
+hvitting,Merlangius merlangus,-11.65374802,2.956951157,42.45,61.06,65.25633333,122,IMR database
+knurr,Eutrigla gurnardus,-12.20546697,3.156344369,149,62.51666667,66.95516667,139,IMR database
+hyse,Melanogrammus aeglefinus,-11.52556943,2.990385028,49.75,62.0495,66.9,149,IMR database
+vanlig fløyfisk,Callionymus lyra,-9.608471158,1.998768616,334.6704,56.55885855,60.95,222,IMR database
+lusuer,Sebastes viviparus,-11.55218069,3.170575515,192.024,62.75083333,66.29016667,136,IMR database
+kveite,Hippoglossus hippoglossus,-12.16190619,3.16326281,98.5,62.75,66.8,110,IMR database
+makrell,Scomber scombrus,-12.22419355,3.159058331,30,62.0495,66.978,4239,IMR database
+piggskate,Raja clavata,-12.41018532,3.115445157,63,62.57374,64.604,104,IMR database
+hummer,Homarus gammarus,-1.853911669,0.714609346,124,58.29716667,67.54833333,5,IMR database
+slimål,Myxine glutinosa,-12.66288802,2.684625394,293.62,58.11666667,71.253,10,IMR database
+sild,Clupea harengus,-12.34671463,3.181596894,42.5,62.2855,66.978,2999,IMR database
+gråsteinbit,Anarhichas lupus,-11.75059991,2.985644111,148.705,62.66,65.54333333,131,IMR database
+Flyndrefamilien,Pleuronectidae,-11.36861247,2.994412495,145,62.57374,66.252,126,Proxy flatfish average*
+torsk,Gadus morhua,-11.4203333,2.948698373,35.49,62.2931,66.92451667,857,Shallow Net Survey Derived
+lyr,Pollachius pollachius,-11.44444022,2.937119492,32.44,62.29028333,66.77761667,329,Shallow Net Survey Derived
+Var,Scophthalmidae,-11.36861247,2.994412495,145,62.57374,66.252,126,IMR database
+Flyndrefisk,Pleuronectiformes,-11.36861247,2.994412495,145,62.57374,66.252,126,IMR database
+Fløyfiskfamilien,Callionymidae,-9.608471158,1.998768616,334.6704,56.55885855,60.95,222,Used C. lyra
+Skatefamilien,Rajidae,-12.41018532,3.115445157,63,62.57374,64.604,104,Used R. Clavata
+berggylt,Labrus bergylta,-11.20158296,3.031879399,N/A,N/A,N/A,N/A,IMR's Wrasse Monitoring Project
+bergnebb,Ctenolabrus rupestris,-11.62279444,3.208429835,N/A,N/A,N/A,N/A,IMR's Wrasse Monitoring Project
+brosme,Brosme brosme,-11.68154393,3.055294528,N/A,N/A,N/A,N/A,IMR database
+brungylt,Acantholabrus palloni,-11.43596442,3.074,N/A,N/A,N/A,N/A,FishBase
+dvergulke,Taurulus bubalis,-11.07486632,2.930445949,N/A,N/A,N/A,N/A,Used  M. scorpius
+femtrådet tangbrosme,Ciliata mustela,-12.83753919,3.207257033,N/A,N/A,N/A,N/A,Used G. vulgaris
+firetrådet tangbrosme,Enchelyopus cimbrius,-12.83753919,3.207257033,N/A,N/A,N/A,N/A,Used G. vulgaris
+gapeflyndre,Hippoglossoides platessoides,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+glassvar,Lepidorhombus whiffiagonis,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+gressgylt,Centrolabrus exoletus,-11.93926661,3.320570134,N/A,N/A,N/A,N/A,IMR's Wrasse Monitoring Project
+grønngylt,Symphodus melops,-11.39711287,3.128236112,N/A,N/A,N/A,N/A,IMR's Wrasse Monitoring Project
+hornkvabbe,Chirolophis ascanii,-12.15864235,3.08019622,N/A,N/A,N/A,N/A,FishBase
+hågjel,Galeus melastomus,-11.67113506,2.757451184,N/A,N/A,N/A,N/A,FishBase
+Kutlingfamilien,Gobiidae,-11.94370838,3.02,N/A,N/A,N/A,N/A,Used G. niger
+lomre,Microstomus kitt,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+panserulke,Agonus cataphractus,-11.07486632,2.930445949,,,,,Used  M. scorpius
+pigghå,Squalus acanthias,-13.12904471,3.180443631,N/A,N/A,N/A,N/A,IMR database
+piggulke,Micrenophrys lilljeborgii,-11.07486632,2.930445949,N/A,N/A,N/A,N/A,Used  M. scorpius
+rødspette,Pleuronectes platessa,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+sandflyndre,Limanda limanda,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+skrubbe,Platichthys flesus,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+smørflyndre,Glyptocephalus cynoglossus,-11.368612,2.9944125,145,62.57374,66.252,126,Proxy flatfish average*
+stor havnål,Entelurus aequoreus,-15.17456083,2.888269378,N/A,N/A,N/A,N/A,FishBase
+stor kantnål,Syngnathus acus,-15.30756435,3.242245537,N/A,N/A,N/A,N/A,FishBase
+strandtangbrosme,Gaidropsarus mediterraneus,-12.83753919,3.207257033,N/A,N/A,N/A,N/A,Used G. vulgaris
+svartkutling,Gobius niger,-11.94370838,3.02,N/A,N/A,N/A,N/A,FishBase
+tangkutling,Gobiusculus flavescens,-11.94370838,3.02,N/A,N/A,N/A,N/A,Used G. niger
+tangsprell,Pholis gunnellus,-12.82,3.097,N/A,N/A,N/A,N/A,IMR database
+tornulke,Icelus bicornis,-11.07486632,2.930445949,N/A,N/A,N/A,N/A,Used  M. scorpius
+vanlig ulke,Myoxocephalus scorpius,-11.07486632,2.930445949,N/A,N/A,N/A,N/A,IMR database
+ål,Anguilla anguilla,-13.81551056,3.15,N/A,N/A,N/A,N/A,FishBase
+ålekvabbe,Zoarces viviparus,-12.28945425,3.02,N/A,N/A,N/A,N/A,FishBase
+Torskefamilien,Gadidae,-11.39798335,2.935422405,52.5,62.0495,66.92451667,1314,"Used average of G. morhua, P. pollachius and P. virens"
+tretrådet tangbrosme,Gaidropsarus vulgaris,-12.83753919,3.207257033,N/A,N/A,N/A,N/A,IMR database
+Gaidropsaridae,Gaidropsaridae,-12.83753919,3.207257033,N/A,N/A,N/A,N/A,Used G. vulgaris
+Steinbitfamilien,Anarhichadidae,-11.75059991,2.985644111,148.705,62.66,65.54333333,131,Used A. lupus
+lysing,Merluccius merluccius,-11.50666858,2.906853377,N/A,N/A,N/A,N/A,IMR database
+Ulkefamilien,Cottidae,-11.07486632,2.930445949,N/A,N/A,N/A,N/A,Used M. scorpius
+havmus,Chimaera monstrosa,-11.74119638,3.026636884,N/A,N/A,N/A,N/A,IMR database
+kloskate,Amblyraja radiata,-12.03796596,3.129310662,N/A,N/A,N/A,N/A,IMR database
+paddetorsk,Raniceps raninus,-11.99096127,3.267,N/A,N/A,N/A,N/A,FishBase

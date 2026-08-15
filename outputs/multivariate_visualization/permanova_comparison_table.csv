@@ -1,0 +1,5 @@
+"Model","Factor","Df","Sum of squares","R2","F","p_value","sig"
+"Absolute biomass (√ biomass; Bray–Curtis)","Latitude",1,10.613,0.091,49.789,"0.005","**"
+"Absolute biomass (√ biomass; Bray–Curtis)","Gear",2,12.052,0.104,28.27,"0.005","**"
+"Proportional biomass (Bray–Curtis)","Latitude",1,12.482,0.105,56.559,"0.005","**"
+"Proportional biomass (Bray–Curtis)","Gear",2,9.381,0.079,21.254,"0.005","**"

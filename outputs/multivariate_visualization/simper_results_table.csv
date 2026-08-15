@@ -1,0 +1,31 @@
+"Model","Gear comparison","Taxon","Contribution (%)","Cumulative contribution (%)","Higher in","Average contribution"
+"Absolute biomass","Fyke net vs Trammel net","Gadus morhua",24.2,24.2,"Trammel net",0.182
+"Absolute biomass","Fyke net vs Trammel net","Pollachius pollachius",23.8,48,"Trammel net",0.179
+"Absolute biomass","Fyke net vs Trammel net","Molva molva",10.6,58.6,"Trammel net",0.079
+"Absolute biomass","Fyke net vs Trammel net","Pollachius virens",8,66.6,"Trammel net",0.06
+"Absolute biomass","Fyke net vs Trammel net","Ctenolabrus rupestris",5.6,72.2,"Fyke net",0.042
+"Absolute biomass","Fyke net vs BRUV","Gadus morhua",27,27,"Fyke net",0.193
+"Absolute biomass","Fyke net vs BRUV","Pollachius pollachius",16.1,43.1,"BRUV",0.115
+"Absolute biomass","Fyke net vs BRUV","Pollachius virens",10.7,53.8,"BRUV",0.076
+"Absolute biomass","Fyke net vs BRUV","Ctenolabrus rupestris",6.1,59.9,"Fyke net",0.044
+"Absolute biomass","Fyke net vs BRUV","Pleuronectidae",5.5,65.4,"BRUV",0.039
+"Absolute biomass","Trammel net vs BRUV","Gadus morhua",22.3,22.3,"Trammel net",0.157
+"Absolute biomass","Trammel net vs BRUV","Pollachius pollachius",22.2,44.5,"Trammel net",0.157
+"Absolute biomass","Trammel net vs BRUV","Molva molva",11.1,55.7,"Trammel net",0.078
+"Absolute biomass","Trammel net vs BRUV","Pollachius virens",10.8,66.5,"BRUV",0.076
+"Absolute biomass","Trammel net vs BRUV","L.mixtus",5.1,71.6,"BRUV",0.036
+"Proportional biomass","Fyke net vs Trammel net","Gadus morhua",31.7,31.7,"Fyke net",0.227
+"Proportional biomass","Fyke net vs Trammel net","Pollachius pollachius",23.4,55.1,"Trammel net",0.168
+"Proportional biomass","Fyke net vs Trammel net","Molva molva",8.4,63.6,"Trammel net",0.06
+"Proportional biomass","Fyke net vs Trammel net","Ctenolabrus rupestris",6.8,70.4,"Fyke net",0.049
+"Proportional biomass","Fyke net vs Trammel net","Pollachius virens",6.6,77,"Trammel net",0.047
+"Proportional biomass","Fyke net vs BRUV","Gadus morhua",32,32,"Fyke net",0.221
+"Proportional biomass","Fyke net vs BRUV","Pollachius pollachius",17.2,49.2,"BRUV",0.119
+"Proportional biomass","Fyke net vs BRUV","Pollachius virens",9.4,58.6,"BRUV",0.065
+"Proportional biomass","Fyke net vs BRUV","Ctenolabrus rupestris",7.1,65.7,"Fyke net",0.049
+"Proportional biomass","Fyke net vs BRUV","Pleuronectidae",4.9,70.6,"BRUV",0.034
+"Proportional biomass","Trammel net vs BRUV","Gadus morhua",27,27,"BRUV",0.186
+"Proportional biomass","Trammel net vs BRUV","Pollachius pollachius",24.6,51.6,"Trammel net",0.17
+"Proportional biomass","Trammel net vs BRUV","Pollachius virens",10.8,62.4,"BRUV",0.075
+"Proportional biomass","Trammel net vs BRUV","Molva molva",10.3,72.7,"Trammel net",0.071
+"Proportional biomass","Trammel net vs BRUV","Pleuronectidae",4.9,77.6,"BRUV",0.034
